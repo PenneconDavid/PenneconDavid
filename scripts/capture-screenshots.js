@@ -10,12 +10,7 @@ const targets = [
   { name: "headliner", url: "https://headliner-phi.vercel.app/", wait: 4000 },
   { name: "wedding", url: "https://ashbyanddavid.com/", wait: 4000 },
   { name: "ballknower", url: "https://ballknower.vercel.app/", wait: 4000 },
-  {
-    name: "oddscout",
-    url: "https://odd-scout.vercel.app/",
-    wait: 3000,
-    scrollTo: "Oracle Contract Features",
-  },
+  { name: "oddscout", url: "https://odd-scout.vercel.app/", wait: 4000 },
   { name: "portfolio", url: "https://daveyrockets.me", wait: 3000 },
   {
     name: "dao-gas",

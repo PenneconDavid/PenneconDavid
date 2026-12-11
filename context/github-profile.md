@@ -21,6 +21,8 @@ The self-hosted metrics workflow (`lowlighter/metrics`), its two SVGs, and the R
 
 Headline changed from "Full-Stack Engineer" to "M&A operator who builds AI deal tooling" (README title and hero banner) to match daveyrockets.me after its Next.js rebuild. The footer line about availability was removed; the profile should not state availability. The blog mention was dropped (the site no longer has a blog). `assets/portfolio.png` and `assets/hero-banner.png` were regenerated 2026-12-11.
 
+The OddScout row was corrected the same day: the project is now spelled OddsScout and compares Kalshi and Polymarket prices with sportsbook lines. The earlier Chainlink oracle version is gone, so the capture script no longer scrolls to "Oracle Contract Features". `assets/oddscout.png` was recaptured.
+
 ## More projects (2026-08-18)
 
 BallKnower and DAO Gas Paymaster were moved here from Featured Work. Also: Hedera Notary Log, Solana NFT Forge, DishSwap, Bulldog NFT Forge.
