@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-  <title id="title">Davey Rockets - Full-Stack Engineer</title>
+  <title id="title">Davey Rockets - M&amp;A operator who builds AI deal tooling</title>
   <desc id="desc">End-to-end products from schema to UI. San Diego.</desc>
   <defs>
     <linearGradient id="orbitBg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -42,7 +42,7 @@
   </g>
 
   <text x="280" y="118" fill="#F3EACC" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="48" font-weight="700">Davey Rockets</text>
-  <text x="280" y="160" fill="#EFBD19" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22" font-weight="600">Full-Stack Engineer</text>
+  <text x="280" y="160" fill="#EFBD19" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22" font-weight="600">M&amp;A operator who builds AI deal tooling</text>
   <text x="280" y="196" fill="#B7AFA3" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16">End-to-end products — from schema to UI. San Diego, CA</text>
 
   <g font-family="Segoe UI, Inter, system-ui, sans-serif">
