@@ -1,10 +1,10 @@
-<img src="./assets/hero-banner.png" alt="Davey Rockets — Full-Stack Engineer" width="100%" />
+<img src="./assets/hero-banner.png" alt="Davey Rockets: M&A operator who builds AI deal tooling" width="100%" />
 
-# David Seibold · Full-Stack Engineer
+# David Seibold · M&A operator who builds AI deal tooling
 
 Eleven years in healthcare M&A taught me how to model risk, cap exposure, and stress-test assumptions. I apply that same discipline to full-stack products — TypeScript, Next.js, APIs, and data — with tests, CI, and live demos you can click through. AI speeds up scaffolding; I review, test, and own every line shipped.
 
-**Portfolio → [daveyrockets.me](https://daveyrockets.me)** · Resume & blog
+**Portfolio → [daveyrockets.me](https://daveyrockets.me)** · Projects, case studies & resume
 
 ---
 
@@ -24,7 +24,7 @@ Eleven years in healthcare M&A taught me how to model risk, cap exposure, and st
 | <a href="https://headliner-phi.vercel.app/"><img src="./assets/headliner.png" alt="Headliner landing page" width="420"/></a> | **[Headliner](https://headliner-phi.vercel.app/)** *(private repo)* | Season-long fantasy game shipped end to end — pure scoring engine, slow and live drafts, bot teams, replay leagues, and nightly scoring jobs on GitHub Actions |
 | <a href="https://ashbyanddavid.com/"><img src="./assets/wedding.png" alt="Ashby & David wedding site" width="420"/></a> | **[Ashby & David](https://ashbyanddavid.com)** *(private repo)* | Custom wedding site with invite-code RSVP, household management, CMS, and a private admin portal |
 | <a href="https://odd-scout.vercel.app/"><img src="./assets/oddscout.png" alt="OddScout demo" width="420"/></a> | **[OddScout](https://odd-scout.vercel.app/)** *(private repo)* | Sportsbook vs Polymarket arbitrage deltas with automated on-chain recording via Chainlink |
-| <a href="https://daveyrockets.me/"><img src="./assets/portfolio.png" alt="Davey Rockets portfolio" width="420"/></a> | **[Davey Rockets](https://daveyrockets.me)** | Full-stack portfolio — JWT auth, CMS, blog, responsive UI |
+| <a href="https://daveyrockets.me/"><img src="./assets/portfolio.png" alt="Davey Rockets portfolio" width="420"/></a> | **[Davey Rockets](https://daveyrockets.me)** | Portfolio on Next.js 16 and TypeScript, with an admin dashboard, project case studies, and automatic project screenshots |
 
 <details>
   <summary><strong>More projects</strong></summary>
@@ -76,5 +76,3 @@ Full background, metrics, and resume → **[daveyrockets.me](https://daveyrocket
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davidseibold/)
 [![X](https://img.shields.io/badge/X-@Davey__Rockets-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Davey_Rockets)
 [![Email](https://img.shields.io/badge/Email-d.seibold@icloud.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:d.seibold@icloud.com)
-
-Full-Stack Engineer · Remote-friendly · Full-time or contract
